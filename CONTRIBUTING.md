@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. This repository holds every way onto Bluefin: an app for
+Thank you for your help. This repository holds every way onto Bluefin: an app for
 each operating system, the browser ISO builder and the migration engine. The
 [`README.md`](README.md) lists the directories.
 
@@ -35,7 +35,7 @@ each operating system, the browser ISO builder and the migration engine. The
 
 ## Things that need the owner
 
-Do not touch secrets, signing keys, environments or package visibility. A
+Do not touch secrets, keys for signatures, environments or package visibility. A
 release or publish workflow needs the owner's explicit OK for each request.
 
 ## License
