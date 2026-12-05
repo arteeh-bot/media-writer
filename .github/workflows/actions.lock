@@ -47,6 +47,7 @@ workflows:
     '.github/workflows/catalog.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/ci-alert.yml': []
+    '.github/workflows/claude-code-review.yml': []
     '.github/workflows/drop-bot-review-requests.yml': []
     '.github/workflows/helper.yml':
         - 'actions/checkout@v7.0.1'
