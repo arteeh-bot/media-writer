@@ -8,7 +8,10 @@ trim_trailing_whitespace = true
 indent_style = space
 indent_size = 2
 
-[*.{go,Makefile}]
+[*.py]
+indent_size = 4
+
+[{*.go,Makefile}]
 indent_style = tab
 
 [*.md]
