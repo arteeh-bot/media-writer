@@ -8,7 +8,7 @@ they keep out of each other's way.
 - One agent takes one issue. It works on its own branch and opens its own pull request.
 - An agent never pushes to the branch of another agent.
 - An agent never merges its own pull request. A maintainer merges, through the merge queue.
-- Notes from a session go in a file of that session, so two pull requests never edit the same notes file.
+- Put notes from a session in a file of that session. Then two pull requests never edit the same notes file.
 - An agent asks a maintainer before it changes a secret, a release workflow or who may publish.
 
 ## Where the rules come from
